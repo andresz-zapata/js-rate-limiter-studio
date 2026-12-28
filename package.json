@@ -1,0 +1,14 @@
+{
+  "name": "js-rate-limiter-studio",
+  "version": "1.0.0",
+  "description": "API Rate Limiter & Analytics Dashboard",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
